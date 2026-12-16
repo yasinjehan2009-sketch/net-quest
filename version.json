@@ -1,6 +1,6 @@
 {
- "version": 4,
- "notes": "Undo and Redo! Use the buttons on the taskbar, or Ctrl+Z and Ctrl+Y.",
+ "version": 5,
+ "notes": "Easier installing: friends can get the desktop app with one line, and the zip now works in Gmail.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
@@ -51,6 +51,7 @@
   "assets/ui/tan_inlay.png",
   "assets/ui/yellow.png",
   "assets/ui/yellow_pressed.png",
+  "get.ps1",
   "index.html",
   "install.ps1"
  ]

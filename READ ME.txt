@@ -1,11 +1,23 @@
 ﻿NET QUEST - a pixel networking adventure
 Made by Yasin Jehan
 
-HOW TO PLAY
+=== PLAY RIGHT NOW (no install) ===
 1. Right-click this zip and choose "Extract All".
 2. Open the "Net Quest" folder.
 3. Double-click index.html. The game opens in your web browser.
 
-Works offline. Your progress saves in your browser.
+=== GET THE DESKTOP APP (updates itself) ===
+1. Press the Windows key, type PowerShell, and open it.
+2. Copy this line, paste it into PowerShell (right-click pastes), and press Enter:
+
+   irm https://yasinjehan2009-sketch.github.io/net-quest/get.ps1 | iex
+
+3. "Net Quest" appears on your desktop. Every time you open it, it gets the newest version.
+
+=== PLAY ONLINE ===
+https://yasinjehan2009-sketch.github.io/net-quest/
+
+Play with friends: click "Share" in the game, host, and send them your 6-letter code.
+Your progress saves on your computer.
 
 Credits: UI art and sounds by Kenney (CC0). Fonts: Press Start 2P and VT323 (SIL Open Font License).
