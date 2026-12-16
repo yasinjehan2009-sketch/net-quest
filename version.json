@@ -1,6 +1,6 @@
 {
- "version": 3,
- "notes": "Faster, more reliable automatic updates.",
+ "version": 4,
+ "notes": "Undo and Redo! Use the buttons on the taskbar, or Ctrl+Z and Ctrl+Y.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
