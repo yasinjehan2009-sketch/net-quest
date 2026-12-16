@@ -7,13 +7,17 @@ try {
     $r = Invoke-RestMethod ($loc.feed + 'version.json?t=' + [DateTime]::UtcNow.Ticks) -TimeoutSec 5
     if ([int]$r.version -gt [int]$loc.version -and $r.files) {
       $tmp = Join-Path $env:TEMP 'netquest-update'
-      Remove-Item $tmp -Recurse -Force; New-Item -ItemType Directory $tmp | Out-Null
+      if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
+      New-Item -ItemType Directory $tmp | Out-Null
       $ok = $true
       foreach ($f in $r.files) {
         $to = Join-Path $tmp $f; New-Item -ItemType Directory -Force (Split-Path $to) | Out-Null
-        try { Invoke-WebRequest ($loc.feed + ($f -replace ' ', '%20')) -OutFile $to -TimeoutSec 30 -UseBasicParsing -ErrorAction Stop } catch { $ok = $false; break }
+        try { Invoke-WebRequest ($loc.feed + ($f -replace ' ', '%20') + '?v=' + $r.version) -OutFile $to -TimeoutSec 30 -UseBasicParsing -ErrorAction Stop } catch { $ok = $false; break }
       }
-      if ($ok) { Copy-Item (Join-Path $tmp '*') $here -Recurse -Force }
+      if ($ok) {
+        foreach ($f in $r.files) { $dst = Join-Path $here $f; New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null; Copy-Item (Join-Path $tmp $f) $dst -Force }
+        $r | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $here 'version.json') -Encoding UTF8
+      }
       Remove-Item $tmp -Recurse -Force
     }
   }

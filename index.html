@@ -3318,5 +3318,5 @@ badge.innerHTML=on&&L?`<span class="lsdot"></span>LIVE · ${L.role==='host'?'Hos
  setTimeout(()=>{if(seen&&V>seen)win('✨ Net Quest updated!',`<b>You now have version ${V}.</b><p>${esc(window.NQ_NOTES)}</p>`,'Cool!');
   else if(F&&location.protocol==='file:')fetch(F+'version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(r=>{if(+r.version>V)win('⬇ Update available',`<b>Version ${r.version} is out!</b><p>${esc(r.notes)}</p><p class="updh">Close Net Quest and open it again from your desktop to install it.</p>`,'OK')}).catch(()=>{})},5000)})();
 </script>
-<script>window.NQ_VERSION=2;window.NQ_FEED="https://yasinjehan2009-sketch.github.io/net-quest/";window.NQ_NOTES="Ranks, a Level Up window, and Live Share upgrades: see who is editing which device, connection speed, and session lock.";</script>
+<script>window.NQ_VERSION=3;window.NQ_FEED="https://yasinjehan2009-sketch.github.io/net-quest/";window.NQ_NOTES="Faster, more reliable automatic updates.";</script>
 </body></html>

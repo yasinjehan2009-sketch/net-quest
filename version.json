@@ -1,6 +1,6 @@
 {
- "version": 2,
- "notes": "Ranks, a Level Up window, and Live Share upgrades: see who is editing which device, connection speed, and session lock.",
+ "version": 3,
+ "notes": "Faster, more reliable automatic updates.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
