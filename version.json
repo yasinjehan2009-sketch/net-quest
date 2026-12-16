@@ -1,6 +1,6 @@
 {
- "version": 6,
- "notes": "Big Windows XP makeover in the style of Packet Tracer: menu bar, device box, Inspect tool, Simulation mode with an Event List, Physical view, plus the new Hub and Access Point.",
+ "version": 7,
+ "notes": "Layout fits every screen size, Noah is much smarter (200+ topics, command explainer, step-by-step guides, quizzes, binary and subnet maths), and new Cisco commands: show interfaces status, show port-security, show arp, show inventory, port security and more.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
