@@ -1,6 +1,6 @@
 {
- "version": 7,
- "notes": "Layout fits every screen size, Noah is much smarter (200+ topics, command explainer, step-by-step guides, quizzes, binary and subnet maths), and new Cisco commands: show interfaces status, show port-security, show arp, show inventory, port security and more.",
+ "version": 8,
+ "notes": "Noah now has his own small neural network (runs offline, understands typos), plus a Packet Tracer-style Drawing Palette and layout polish.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
