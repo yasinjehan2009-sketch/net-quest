@@ -1,6 +1,6 @@
 {
- "version": 1,
- "notes": "Auto-updates are here! Net Quest now updates itself when you open it.",
+ "version": 2,
+ "notes": "Ranks, a Level Up window, and Live Share upgrades: see who is editing which device, connection speed, and session lock.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
