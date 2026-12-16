@@ -1,6 +1,6 @@
 {
- "version": 5,
- "notes": "Easier installing: friends can get the desktop app with one line, and the zip now works in Gmail.",
+ "version": 6,
+ "notes": "Big Windows XP makeover in the style of Packet Tracer: menu bar, device box, Inspect tool, Simulation mode with an Event List, Physical view, plus the new Hub and Access Point.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
