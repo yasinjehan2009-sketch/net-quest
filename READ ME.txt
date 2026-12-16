@@ -1,0 +1,11 @@
+﻿NET QUEST - a pixel networking adventure
+Made by Yasin Jehan
+
+HOW TO PLAY
+1. Right-click this zip and choose "Extract All".
+2. Open the "Net Quest" folder.
+3. Double-click index.html. The game opens in your web browser.
+
+Works offline. Your progress saves in your browser.
+
+Credits: UI art and sounds by Kenney (CC0). Fonts: Press Start 2P and VT323 (SIL Open Font License).
