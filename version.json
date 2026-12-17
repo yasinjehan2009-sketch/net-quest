@@ -1,6 +1,6 @@
 {
- "version": 8,
- "notes": "Noah now has his own small neural network (runs offline, understands typos), plus a Packet Tracer-style Drawing Palette and layout polish.",
+ "version": 9,
+ "notes": "Brought back the original Noah text box and layout.",
  "feed": "https://yasinjehan2009-sketch.github.io/net-quest/",
  "files": [
   "Install Net Quest.cmd",
